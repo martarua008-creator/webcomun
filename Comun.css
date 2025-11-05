@@ -1,0 +1,278 @@
+
+@font-face{/*establecer las fuentes de texto*/
+    font-family: 'Titulo';
+    src: url('./Tipografias/Titulos/inter/Inter-VariableFont_slnt\,wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'Texto';
+    src: url('./Tipografias/Texto/heading/Heading-Pro-Book-trial.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+
+body {
+    /*Pone los margenes a cero quitando las partes en blanco*/
+    margin: 0;
+}
+
+
+/*SECCION de navegacion*/
+.menu {
+    font-family: 'Titulo', sans-serif;/*en caso de que no encunte "titulo" buscara otra que no tenga serif*/
+    font-size: 20px;
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    padding: 0 50px;
+    list-style: none; /* Elimina los puntos de la lista */
+
+}
+
+.cabecera{ /*color y distribucion de elementos* backgoud y display flex/
+    /* Alguna manera de situarlo arriba del completo y que no se mueva */
+    display: flex;
+    justify-content: space-between;
+    background-color: #161147;
+
+    height: 8rem;
+    width: 100%;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    /*Centrar Contenido*/
+}
+
+.cabecera_sesion{ /*Boton inicio de sesion*/
+    color: #2C2C2C;
+    border-radius: 8px;
+    font-weight: bold;
+    border: solid 0;
+    background-color: #ffffff;
+    padding: 8px;
+}
+
+.cabecera_registro{/*Boton de registro*/
+    border-radius: 8px;
+    border: solid 0;
+    background-color: #2C2C2C;
+    padding: 8px;
+}
+
+.logo {
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    padding: 0 70px;
+    /*Hay alguna manera de poner el logo al lado opuesto de la lista?*/
+}
+
+.logo-imagen {
+    height: 100px;
+    width: 103px;
+}
+
+/*SECCION de presentacion*/
+
+.presentacion_contenido {
+
+    
+    background-image: url(./Imagenes/Imagen_Fondo_Seccion_1.png);/*Establece la imagen como fondo*/
+    background-size: cover;/*Se ajusta el fondo para ocupar el espacio disponible*/
+    background-position: center;/*Centra la imagen dentro del elemento, el foco siempre este en el medio*/
+    background-repeat: no-repeat;/*Obliga a que no se repita en caso de no caber*/
+
+    height: 653px;
+
+    padding: 1rem 5rem; /* padding: [1rem/arriba] [5rem/derecha] [abajo] [izquierda]*/
+    display: flex;
+    flex-direction: column;/*Los pone en columna*/
+    justify-content: center; /* Centra verticalmente */
+    align-items: flex-start; /*Alinea a la izquierda*/
+}
+
+.presentacion_titulo {
+    color: #ffffff;
+    margin: 0; /* Elimina márgenes por defecto*/
+
+    font-family: 'Titulo', sans-serif;
+    font-weight: bold;/*Letra en negrita*/
+    font-size: 64px;
+
+
+}
+
+.presentacion_subtitulo {
+    font-family: 'Texto', sans-serif;
+    font-size: 20px;
+    font-weight: 13px;
+
+
+    color: #ffffff;
+    margin-top: 1rem; /* Elimina márgenes por defecto y pone margen entre el titulo y el subtitulo (solo desde arriba)*/
+    font-size: 1rem;/*Tamaño de la letra*/
+}
+
+
+
+
+
+/*SECCION Desfinicion*/
+
+.descripcion{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;/*Da margen entre cada carta*/
+    align-items: center; /*Situa los elementos todos en el centro*/
+
+    /*Superponer las cartas encima de la imagen_Fondo de la otra seccion*/
+    
+}
+
+.descripción_imagen{
+    width: 100%;/*permite tener las imagenes al maximo*/
+    height: 413px;
+    border-radius: 10px;
+
+}
+
+.descripcion_contenido h4{ /*Solo los h4 que hay dentro de esa clase se les amplica las reglas*/
+    font-family: 'Titulo', sans-serif;
+    font-size: 20px;
+    
+    text-align: center;
+    font-weight: bold;/*Lo pone en negrita*/
+}
+
+.descripcion_contenido p{
+    font-family: 'Texto', sans-serif;
+    font-size: 13px;
+    
+    padding-bottom: 12rem;/*empuja la seccion de "quiensomos" abajo dejando espacio entre cada una de ellas*/
+}
+
+
+
+/*SECCION "quiensomos"*/
+
+
+
+
+
+
+/*SECCION que_ofrecemos*/
+
+.queofrecemos{
+    margin-top: 5%;
+    padding-left: 3%;
+
+}
+
+.grid-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem; 
+    padding-top: 2%;
+    padding-left: 10%;
+}
+
+.items{
+    border-radius: 12px;
+    border: 2px solid #28AAFA;
+    width: 523px;
+    text-align: center;
+}
+
+.destacado {
+    padding-top: 2%;
+    text-align: center;
+}
+
+
+
+/*.destacado{
+    padding: 3rem 52.5rem; 
+    text-align: center;  Posibilidad de ser quitado
+}*/
+
+
+
+
+/* SECCION IMPACTO*/
+
+
+
+
+
+
+/*SECCION reseñas*/
+
+
+
+
+/*SECCION footer*/
+
+footer{
+    padding: 5rem 1rem;
+    background-color: #161147;
+    height: 30rem;
+    color: #ffffff;
+}
+
+.imagen_logo_footer{
+    height: 100px;
+    width: 103px;
+}
+
+.footer_sociales_logo{
+    display: flex;
+    flex-direction: column;
+
+    font-family: 'Titulo', sans-serif;
+    font-size: 15px;
+    font-weight:lighter;/*para que se vea mas suave y no tan potente*/
+    opacity: 80%;/*opacidad*/
+}
+
+.footer_contenido{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footer_redes_imagen{
+    width: 100%x;
+    height: 40px;
+}
+
+.footer_columna{
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: left;
+}
+
+.footer_columna ul{
+    font-family: 'Titulo', sans-serif;
+    font-size: 15px;
+    font-weight:lighter;/*para que se vea mas suave y no tan potente*/
+    opacity: 80%;/*opacidad*/
+
+    list-style: none;/*quita los puntos de las listas*/
+    padding: 1rem;
+    padding: 0 12rem;/*empuja todas las listas lejos de la "pared"/lado*/
+}
+
+.footer_columna li{
+    padding: 0 0 1rem;/*separa la lista*/
+}
